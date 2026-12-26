@@ -3,6 +3,8 @@
 A text-to-image web app: **React** UI, **FastAPI** backend, **Stable Diffusion 1.5** running through
 **Hugging Face Diffusers** on **PyTorch**. Tuned for an 8 GB GPU (RTX 3050).
 
+![Text to Image Studio](docsscreenshot.png)
+
 ## Features
 
 - Text-to-image and image-to-image (upload a picture, reimagine it with a prompt)
