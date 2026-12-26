@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic>=2.7
+pillow>=10.3
+
+# Model stack. Install the CUDA build of torch FIRST (see README), then the rest:
+torch
+diffusers>=0.30
+transformers>=4.44
+accelerate>=0.33
+safetensors>=0.4
